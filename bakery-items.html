@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bakery Items | Bakers Bites</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body data-page="bakery">
+    <section class="hero-wrapper" id="home">
+        <header class="main-header">
+            <a href="index.html" class="logo"><img src="logo.png" alt="Bakers Bites Logo"></a>
+            <button class="toggle" id="toggle" type="button" aria-label="Toggle navigation"
+                aria-expanded="false">☰</button>
+            <nav id="navbar"><a href="index.html">Home</a><a href="about.html">About Us</a><a
+                    href="cakes.html">Cakes</a><a href="bakery-items.html" class="current">Bakery Items</a><a
+                    href="products.html">Our Products</a><a href="contact.html">Contact Us</a><a href="cart.html"
+                    class="cart-link">Cart <span class="cart-badge" id="cartCount" hidden>0</span></a></nav>
+        </header>
+        <section class="hero-slider" aria-label="Featured bakery highlights">
+            <div class="slide active"><img src="slide10.jpg" alt="Fresh bakery display with breads and pastries">
+                <div class="slide-content">
+                    <h1>Bakers Bites</h1>
+                    <h2>Freshly Baked, Always Delicious!</h2>
+                    <p>Enjoy delicious cakes, pastries and sweet treats made to bring happiness to every moment.</p><a
+                        href="products.html" class="hero-btn">Shop Now</a>
+                </div>
+            </div>
+            <div class="slide"><img src="slide11.jpg" alt="Fresh assortment of breads and croissants">
+                <div class="slide-content">
+                    <h1>Sweet Moments</h1>
+                    <h2>Make Every Celebration Special</h2>
+                    <p>From beautiful birthday cakes to delicious cupcakes, we have something sweet for every occasion.
+                    </p><a href="cakes.html" class="hero-btn">Explore Cakes</a>
+                </div>
+            </div>
+            <div class="slide"><img src="slide12.jpg" alt="Freshly baked pastries and desserts">
+                <div class="slide-content">
+                    <h1>Delicious Treats</h1>
+                    <h2>A Little Happiness in Every Bite</h2>
+                    <p>Discover our donuts, cookies, pastries and freshly baked breads.</p><a href="bakery-items.html"
+                        class="hero-btn">Explore Products</a>
+                </div>
+            </div>
+            <button class="slider-arrow prev" type="button" aria-label="Previous slide">&#10094;</button>
+            <button class="slider-arrow next" type="button" aria-label="Next slide">&#10095;</button>
+            <div class="slider-dots"><button class="dot active" type="button" aria-label="Slide 1"></button><button
+                    class="dot" type="button" aria-label="Slide 2"></button><button class="dot" type="button"
+                    aria-label="Slide 3"></button></div>
+        </section>
+    </section>
+    <main class="light">
+        <section class="wrap">
+            <div class="heading"><span class="label">FRESH FROM THE OVEN</span>
+                <h2>Bakery Items</h2>
+                <p>Breads, pastries, cookies and more, baked every morning.</p>
+            </div>
+            <div class="chips" id="chips"><button type="button" class="chip active" data-cat="all">All</button><button
+                    type="button" class="chip" data-cat="bread">Fresh Bread</button><button type="button" class="chip"
+                    data-cat="croissant">Croissants</button><button type="button" class="chip"
+                    data-cat="donut">Donuts</button><button type="button" class="chip"
+                    data-cat="cookie">Cookies</button><button type="button" class="chip"
+                    data-cat="pastry">Pastries</button><button type="button" class="chip"
+                    data-cat="muffin">Muffins</button><button type="button" class="chip"
+                    data-cat="brownie">Brownies</button><button type="button" class="chip"
+                    data-cat="dessert">Desserts</button><button type="button" class="chip"
+                    data-cat="cupcake">Cupcakes</button><button type="button" class="chip" data-cat="savory">Savory
+                    Items</button></div>
+            <div class="cake-tools">
+                <div class="cake-search"><input type="search" id="shopSearch" placeholder="Search by name or flavor..."
+                        aria-label="Search products"><button type="button" id="shopSearchBtn">Search</button></div>
+                <select id="shopSort" aria-label="Sort products">
+                    <option value="default">Sort by</option>
+                    <option value="low">Price: Low to High</option>
+                    <option value="high">Price: High to Low</option>
+                    <option value="name">Name: A to Z</option>
+                </select>
+            </div>
+            <p class="count" id="shopCount">13 items</p>
+            <div class="cake-grid" id="shopGrid">
+                <article class="cake-product" data-product-id="6" data-cat="cupcake" data-price="900"
+                    data-name="chocolate cupcakes"
+                    data-search="chocolate cupcakes cupcakes mini cakes topped with creamy chocolate frosting.">
+                    <a class="cake-product-image" href="product-details.html?id=6"
+                        aria-label="View Chocolate Cupcakes"><img
+                            src="https://images.unsplash.com/photo-1571115177098-24ec42ed204d?w=700&q=80"
+                            alt="Chocolate Cupcakes" loading="lazy"></a>
+                    <div class="cake-product-info">
+                        <span class="cake-type">Cupcakes</span>
+                        <h3>Chocolate Cupcakes</h3>
+                        <p>Mini cakes topped with creamy chocolate frosting.</p>
+                        <div class="cake-product-bottom"><strong>Rs. 900</strong></div>
+                        <div class="btn-row"><a class="mini-btn" href="product-details.html?id=6">View
+                                Details</a><button class="order-cake-btn" type="button" data-add="6">Add to
+                                Cart</button></div>
+                    </div>
+                </article>
+                <article class="cake-product" data-product-id="12" data-cat="cupcake" data-price="850"
+                    data-name="vanilla cream cupcakes"
+                    data-search="vanilla cream cupcakes cupcakes soft vanilla cupcakes with a creamy topping.">
+                    <a class="cake-product-image" href="product-details.html?id=12"
+                        aria-label="View Vanilla Cream Cupcakes"><img
+                            src="https://images.unsplash.com/photo-1519869325930-281384150729?w=700&q=80"
+                            alt="Vanilla Cream Cupcakes" loading="lazy"></a>
+                    <div class="cake-product-info">
+                        <span class="cake-type">Cupcakes</span>
+                        <h3>Vanilla Cream Cupcakes</h3>
+                        <p>Soft vanilla cupcakes with a creamy topping.</p>
+                        <div class="cake-product-bottom"><strong>Rs. 850</strong></div>
+                        <div class="btn-row"><a class="mini-btn" href="product-details.html?id=12">View
+                                Details</a><button class="order-cake-btn" type="button" data-add="12">Add to
+                                Cart</button></div>
+                    </div>
+                </article>
+                <article class="cake-product" data-product-id="13" data-cat="bread" data-price="180"
+                    data-name="white bread" data-search="white bread fresh bread soft and fresh white bakery bread.">
+                    <a class="cake-product-image" href="product-details.html?id=13" aria-label="View White Bread"><img
+                            src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=700&q=80"
+                            alt="White Bread" loading="lazy"></a>
+                    <div class="cake-product-info">
+                        <span class="cake-type">Fresh Bread</span>
+                        <h3>White Bread</h3>
+                        <p>Soft and fresh white bakery bread.</p>
+                        <div class="cake-product-bottom"><strong>Rs. 180</strong></div>
+                        <div class="btn-row"><a class="mini-btn" href="product-details.html?id=13">View
+                                Details</a><button class="order-cake-btn" type="button" data-add="13">Add to
+                                Cart</button></div>
+                    </div>
+                </article>
+                <article class="cake-product" data-product-id="14" data-cat="bread" data-price="250"
+                    data-name="garlic bread"
+                    data-search="garlic bread fresh bread crusty bread with garlic and butter.">
+                    <a class="cake-product-image" href="product-details.html?id=14" aria-label="View Garlic Bread"><img
+                            src="garlic bread.jpg"
+                            alt="Garlic Bread" loading="lazy"></a>
+                    <div class="cake-product-info">
+                        <span class="cake-type">Fresh Bread</span>
+                        <h3>Garlic Bread</h3>
+                        <p>Crusty bread with garlic and butter.</p>
+                        <div class="cake-product-bottom"><strong>Rs. 250</strong></div>
+                        <div class="btn-row"><a class="mini-btn" href="product-details.html?id=14">View
+                                Details</a><button class="order-cake-btn" type="button" data-add="14">Add to
+                                Cart</button></div>
+                    </div>
+                </article>
+                <article class="cake-product" data-product-id="15" data-cat="croissant" data-price="220"
+                    data-name="butter croissant"
+                    data-search="butter croissant croissants flaky, buttery and crispy croissant.">
+                    <a class="cake-product-image" href="product-details.html?id=15"
+                        aria-label="View Butter Croissant"><span class="cake-tag">Popular</span><img
+                            src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=700&q=80"
+                            alt="Butter Croissant" loading="lazy"></a>
+                    <div class="cake-product-info">
+                        <span class="cake-type">Croissants</span>
+                        <h3>Butter Croissant</h3>
+                        <p>Flaky, buttery and crispy croissant.</p>
+                        <div class="cake-product-bottom"><strong>Rs. 220</strong></div>
+                        <div class="btn-row"><a class="mini-btn" href="product-details.html?id=15">View
+                                Details</a><button class="order-cake-btn" type="button" data-add="15">Add to
+                                Cart</button></div>
+                    </div>
+                </article>
+                <article class="cake-product" data-product-id="16" data-cat="donut" data-price="180"
+                    data-name="chocolate donut"
+                    data-search="chocolate donut donuts fresh donut covered with chocolate.">
+                    <a class="cake-product-image" href="product-details.html?id=16"
+                        aria-label="View Chocolate Donut"><img
+                            src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=700&q=80"
+                            alt="Chocolate Donut" loading="lazy"></a>
+                    <div class="cake-product-info">
+                        <span class="cake-type">Donuts</span>
+                        <h3>Chocolate Donut</h3>
+                        <p>Fresh donut covered with chocolate.</p>
+                        <div class="cake-product-bottom"><strong>Rs. 180</strong></div>
+                        <div class="btn-row"><a class="mini-btn" href="product-details.html?id=16">View
+                                Details</a><button class="order-cake-btn" type="button" data-add="16">Add to
+                                Cart</button></div>
+                    </div>
+                </article>
+                <article class="cake-product" data-product-id="17" data-cat="donut" data-price="170"
+                    data-name="cream donut" data-search="cream donut donuts soft donut filled with vanilla cream.">
+                    <a class="cake-product-image" href="product-details.html?id=17" aria-label="View Cream Donut"><img
+                            src="https://images.unsplash.com/photo-1550617931-e17a7b70dce2?w=700&q=80" alt="Cream Donut"
+                            loading="lazy"></a>
+                    <div class="cake-product-info">
+                        <span class="cake-type">Donuts</span>
+                        <h3>Cream Donut</h3>
+                        <p>Soft donut filled with vanilla cream.</p>
+                        <div class="cake-product-bottom"><strong>Rs. 170</strong></div>
+                        <div class="btn-row"><a class="mini-btn" href="product-details.html?id=17">View
+                                Details</a><button class="order-cake-btn" type="button" data-add="17">Add to
+                                Cart</button></div>
+                    </div>
+                </article>
+                <article class="cake-product" data-product-id="18" data-cat="cookie" data-price="350"
+                    data-name="chocolate chip cookies"
+                    data-search="chocolate chip cookies cookies crunchy cookies loaded with chocolate chips.">
+                    <a class="cake-product-image" href="product-details.html?id=18"
+                        aria-label="View Chocolate Chip Cookies"><img
+                            src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=700&q=80"
+                            alt="Chocolate Chip Cookies" loading="lazy"></a>
+                    <div class="cake-product-info">
+                        <span class="cake-type">Cookies</span>
+                        <h3>Chocolate Chip Cookies</h3>
+                        <p>Crunchy cookies loaded with chocolate chips.</p>
+                        <div class="cake-product-bottom"><strong>Rs. 350</strong></div>
+                        <div class="btn-row"><a class="mini-btn" href="product-details.html?id=18">View
+                                Details</a><button class="order-cake-btn" type="button" data-add="18">Add to
+                                Cart</button></div>
+                    </div>
+                </article>
+                <article class="cake-product" data-product-id="19" data-cat="pastry" data-price="200"
+                    data-name="vanilla pastry"
+                    data-search="vanilla pastry pastries soft vanilla pastry with delicious cream.">
+                    <a class="cake-product-image" href="product-details.html?id=19"
+                        aria-label="View Vanilla Pastry"><img
+                            src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?w=700&q=80"
+                            alt="Vanilla Pastry" loading="lazy"></a>
+                    <div class="cake-product-info">
+                        <span class="cake-type">Pastries</span>
+                        <h3>Vanilla Pastry</h3>
+                        <p>Soft vanilla pastry with delicious cream.</p>
+                        <div class="cake-product-bottom"><strong>Rs. 200</strong></div>
+                        <div class="btn-row"><a class="mini-btn" href="product-details.html?id=19">View
+                                Details</a><button class="order-cake-btn" type="button" data-add="19">Add to
+                                Cart</button></div>
+                    </div>
+                </article>
+                <article class="cake-product" data-product-id="20" data-cat="muffin" data-price="230"
+                    data-name="blueberry muffin"
+                    data-search="blueberry muffin muffins moist muffin full of blueberries.">
+                    <a class="cake-product-image" href="product-details.html?id=20"
+                        aria-label="View Blueberry Muffin"><img
+                            src="https://images.unsplash.com/photo-1571115177098-24ec42ed204d?w=700&q=80"
+                            alt="Blueberry Muffin" loading="lazy"></a>
+                    <div class="cake-product-info">
+                        <span class="cake-type">Muffins</span>
+                        <h3>Blueberry Muffin</h3>
+                        <p>Moist muffin full of blueberries.</p>
+                        <div class="cake-product-bottom"><strong>Rs. 230</strong></div>
+                        <div class="btn-row"><a class="mini-btn" href="product-details.html?id=20">View
+                                Details</a><button class="order-cake-btn" type="button" data-add="20">Add to
+                                Cart</button></div>
+                    </div>
+                </article>
+                <article class="cake-product" data-product-id="21" data-cat="brownie" data-price="250"
+                    data-name="fudgy brownies" data-search="fudgy brownies brownies rich and fudgy chocolate brownies.">
+                    <a class="cake-product-image" href="product-details.html?id=21"
+                        aria-label="View Fudgy Brownies"><img
+                            src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=700&q=80"
+                            alt="Fudgy Brownies" loading="lazy"></a>
+                    <div class="cake-product-info">
+                        <span class="cake-type">Brownies</span>
+                        <h3>Fudgy Brownies</h3>
+                        <p>Rich and fudgy chocolate brownies.</p>
+                        <div class="cake-product-bottom"><strong>Rs. 250</strong></div>
+                        <div class="btn-row"><a class="mini-btn" href="product-details.html?id=21">View
+                                Details</a><button class="order-cake-btn" type="button" data-add="21">Add to
+                                Cart</button></div>
+                    </div>
+                </article>
+                <article class="cake-product" data-product-id="22" data-cat="dessert" data-price="450"
+                    data-name="classic tiramisu cup"
+                    data-search="classic tiramisu cup desserts coffee-soaked layers with mascarpone cream.">
+                    <a class="cake-product-image" href="product-details.html?id=22"
+                        aria-label="View Classic Tiramisu Cup"><img
+                            src="https://images.unsplash.com/photo-1517433670267-08bbd4be890f?w=700&q=80"
+                            alt="Classic Tiramisu Cup" loading="lazy"></a>
+                    <div class="cake-product-info">
+                        <span class="cake-type">Desserts</span>
+                        <h3>Classic Tiramisu Cup</h3>
+                        <p>Coffee-soaked layers with mascarpone cream.</p>
+                        <div class="cake-product-bottom"><strong>Rs. 450</strong></div>
+                        <div class="btn-row"><a class="mini-btn" href="product-details.html?id=22">View
+                                Details</a><button class="order-cake-btn" type="button" data-add="22">Add to
+                                Cart</button></div>
+                    </div>
+                </article>
+                <article class="cake-product" data-product-id="23" data-cat="savory" data-price="150"
+                    data-name="chicken patties"
+                    data-search="chicken patties savory items flaky pastry filled with seasoned chicken.">
+                    <a class="cake-product-image" href="product-details.html?id=23"
+                        aria-label="View Chicken Patties"><img
+                            src="https://images.unsplash.com/photo-1549931319-a545dcf3bc73?w=700&q=80"
+                            alt="Chicken Patties" loading="lazy"></a>
+                    <div class="cake-product-info">
+                        <span class="cake-type">Savory Items</span>
+                        <h3>Chicken Patties</h3>
+                        <p>Flaky pastry filled with seasoned chicken.</p>
+                        <div class="cake-product-bottom"><strong>Rs. 150</strong></div>
+                        <div class="btn-row"><a class="mini-btn" href="product-details.html?id=23">View
+                                Details</a><button class="order-cake-btn" type="button" data-add="23">Add to
+                                Cart</button></div>
+                    </div>
+                </article>
+            </div>
+            <p class="no-results" id="shopEmpty" hidden>Nothing found. Try another search or category.</p>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="footer-grid">
+            <div>
+                <h3>Bakers Bites</h3>
+                <p>Freshly baked happiness in every bite.</p>
+            </div>
+            <div>
+                <h4>Explore</h4><a href="index.html">Home</a><a href="about.html">About Us</a><a
+                    href="cakes.html">Cakes</a><a href="bakery-items.html">Bakery Items</a><a href="products.html">Our
+                    Products</a><a href="contact.html">Contact Us</a><a href="cart.html">Cart</a>
+            </div>
+            <div>
+                <h4>Visit Us</h4>
+                <p>Shop No. 12, Block 7, Main Rashid Minhas Road, Gulshan-e-Iqbal, Karachi, Sindh, Pakistan.</p>
+                <p>Every day, 9:00 AM to 10:00 PM</p>
+                <p>+92 334 7069540</p>
+                <p>hello@bakersbites.com</p>
+            </div>
+            <div>
+                <h4>Follow</h4><a href="#">Instagram</a><a href="#">Facebook</a><a href="#">TikTok</a>
+            </div>
+        </div>
+        <p class="copy">© 2026 Bakers Bites | All Rights Reserved</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

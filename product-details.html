@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details | Bakers Bites</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="details">
+<section class="hero-wrapper" id="home">
+    <header class="main-header">
+        <a href="index.html" class="logo"><img src="logo.png" alt="Bakers Bites Logo"></a>
+        <button class="toggle" id="toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+        <nav id="navbar"><a href="index.html">Home</a><a href="about.html">About Us</a><a href="cakes.html">Cakes</a><a href="bakery-items.html">Bakery Items</a><a href="products.html">Our Products</a><a href="contact.html">Contact Us</a><a href="cart.html" class="cart-link">Cart <span class="cart-badge" id="cartCount" hidden>0</span></a></nav>
+    </header>
+    <section class="hero-slider" aria-label="Featured bakery highlights">
+        <div class="slide active"><img src="slide6.jpg" alt="Fresh bakery display with breads and pastries"><div class="slide-content"><h1>Bakers Bites</h1><h2>Freshly Baked, Always Delicious!</h2><p>Enjoy delicious cakes, pastries and sweet treats made to bring happiness to every moment.</p><a href="products.html" class="hero-btn">Shop Now</a></div></div>
+        <div class="slide"><img src="slide2.jpg" alt="Fresh assortment of breads and croissants"><div class="slide-content"><h1>Sweet Moments</h1><h2>Make Every Celebration Special</h2><p>From beautiful birthday cakes to delicious cupcakes, we have something sweet for every occasion.</p><a href="cakes.html" class="hero-btn">Explore Cakes</a></div></div>
+        <div class="slide"><img src="slide3.jpg" alt="Freshly baked pastries and desserts"><div class="slide-content"><h1>Delicious Treats</h1><h2>A Little Happiness in Every Bite</h2><p>Discover our donuts, cookies, pastries and freshly baked breads.</p><a href="bakery-items.html" class="hero-btn">Explore Products</a></div></div>
+        <button class="slider-arrow prev" type="button" aria-label="Previous slide">&#10094;</button>
+        <button class="slider-arrow next" type="button" aria-label="Next slide">&#10095;</button>
+        <div class="slider-dots"><button class="dot active" type="button" aria-label="Slide 1"></button><button class="dot" type="button" aria-label="Slide 2"></button><button class="dot" type="button" aria-label="Slide 3"></button></div>
+    </section>
+</section>
+<main class="light">
+<section class="wrap">
+    <nav class="crumbs"><a href="index.html">Home</a> / <a href="products.html">Products</a> / <span id="detailCrumb">Product Details</span></nav>
+    <div class="detail" id="detail">
+        <img id="detailImage" src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=1000&q=80" alt="Selected bakery product">
+        <div>
+            <span class="label" id="detailCategory">BAKERY FAVOURITE</span>
+            <h1 id="detailName">Product Name</h1>
+            <p class="price" id="dPrice">Rs. 0</p>
+            <p class="desc" id="detailDescription">Choose one of our freshly prepared bakery favourites.</p>
+            <label>Size / Variation<select id="dSize"><option value="default">Standard</option></select></label>
+            <label>Quantity <span class="qty"><button type="button" id="dMinus" aria-label="Decrease">−</button><output id="dQty">1</output><button type="button" id="dPlus" aria-label="Increase">+</button></span></label>
+            <div class="btn-row"><button class="btn" type="button" id="dAdd">Add to Cart</button><a class="mini-btn" href="cart.html">Go to Cart</a></div>
+            <p class="note" id="detailNote"></p>
+        </div>
+    </div>
+</section>
+<section class="wrap"><div class="heading"><h2>You May Also Like</h2></div><div class="cake-grid" id="related">
+    <article class="cake-product"><a class="cake-product-image" href="cakes.html"><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=700&q=80" alt="Birthday cake"></a><div class="cake-product-info"><h3>Explore More Cakes</h3><p>Find a sweet treat for your next celebration.</p><a class="mini-btn" href="cakes.html">Browse Cakes</a></div></article>
+    <article class="cake-product"><a class="cake-product-image" href="bakery-items.html"><img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=700&q=80" alt="Croissant"></a><div class="cake-product-info"><h3>Fresh Bakery Items</h3><p>Discover breads, pastries, cookies and more.</p><a class="mini-btn" href="bakery-items.html">Browse Bakery</a></div></article>
+</div></section>
+</main>
+<footer class="site-footer">
+    <div class="footer-grid">
+        <div><h3>Bakers Bites</h3><p>Freshly baked happiness in every bite.</p></div>
+        <div><h4>Explore</h4><a href="index.html">Home</a><a href="about.html">About Us</a><a href="cakes.html">Cakes</a><a href="bakery-items.html">Bakery Items</a><a href="products.html">Our Products</a><a href="contact.html">Contact Us</a><a href="cart.html">Cart</a></div>
+        <div><h4>Visit Us</h4><p>Shop 1, Main Boulevard, Karachi, Pakistan</p><p>Every day, 9:00 AM to 10:00 PM</p><p>+92 300 0000000</p><p>hello@bakersbites.com</p></div>
+        <div><h4>Follow</h4><a href="#">Instagram</a><a href="#">Facebook</a><a href="#">TikTok</a></div>
+    </div>
+    <p class="copy">© 2026 Bakers Bites | All Rights Reserved</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

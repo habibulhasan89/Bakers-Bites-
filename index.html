@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bakers Bites | Freshly Baked Happiness</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body data-page="home">
+    <section class="hero-wrapper" id="home">
+        <header class="main-header">
+            <a href="index.html" class="logo"><img src="logo.png" alt="Bakers Bites Logo"></a>
+            <button class="toggle" id="toggle" type="button" aria-label="Toggle navigation"
+                aria-expanded="false">☰</button>
+            <nav id="navbar"><a href="index.html" class="current">Home</a><a href="about.html">About Us</a><a
+                    href="cakes.html">Cakes</a><a href="bakery-items.html">Bakery Items</a><a href="products.html">Our
+                    Products</a><a href="contact.html">Contact Us</a><a href="cart.html" class="cart-link">Cart <span
+                        class="cart-badge" id="cartCount" hidden>0</span></a></nav>
+        </header>
+        <section class="hero-slider" aria-label="Featured bakery highlights">
+            <div class="slide active"><img src="slider1.jpg" alt="Fresh bakery display with breads and pastries">
+                <div class="slide-content">
+                    <h1>Bakers Bites</h1>
+                    <h2>Freshly Baked, Always Delicious!</h2>
+                    <p>Enjoy delicious cakes, pastries and sweet treats made to bring happiness to every moment.</p><a
+                        href="products.html" class="hero-btn">Shop Now</a>
+                </div>
+            </div>
+            <div class="slide"><img src="slide2.jpg" alt="Fresh assortment of breads and croissants">
+                <div class="slide-content">
+                    <h1>Sweet Moments</h1>
+                    <h2>Make Every Celebration Special</h2>
+                    <p>From beautiful birthday cakes to delicious cupcakes, we have something sweet for every occasion.
+                    </p><a href="cakes.html" class="hero-btn">Explore Cakes</a>
+                </div>
+            </div>
+            <div class="slide"><img src="slide3.jpg" alt="Freshly baked pastries and desserts">
+                <div class="slide-content">
+                    <h1>Delicious Treats</h1>
+                    <h2>A Little Happiness in Every Bite</h2>
+                    <p>Discover our donuts, cookies, pastries and freshly baked breads.</p><a href="bakery-items.html"
+                        class="hero-btn">Explore Products</a>
+                </div>
+            </div>
+            <button class="slider-arrow prev" type="button" aria-label="Previous slide">&#10094;</button>
+            <button class="slider-arrow next" type="button" aria-label="Next slide">&#10095;</button>
+            <div class="slider-dots"><button class="dot active" type="button" aria-label="Slide 1"></button><button
+                    class="dot" type="button" aria-label="Slide 2"></button><button class="dot" type="button"
+                    aria-label="Slide 3"></button></div>
+        </section>
+    </section>
+    <main class="light">
+        <section class="wrap">
+            <div class="heading"><span class="label">FRESH TODAY</span>
+                <h2>Featured Bakery Products</h2>
+                <p>Our customers' favourites, baked this morning.</p>
+            </div>
+            <div class="cake-grid" id="featured">
+                <article class="cake-product" data-product-id="1" data-cat="birthday" data-price="1800"
+                    data-name="vanilla birthday cake"
+                    data-search="vanilla birthday cake birthday cakes soft vanilla sponge with smooth, creamy frosting.">
+                    <a class="cake-product-image" href="product-details.html?id=1"
+                        aria-label="View Vanilla Birthday Cake"><span class="cake-tag">Popular</span><img
+                            src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=700&q=80"
+                            alt="Vanilla Birthday Cake" loading="lazy"></a>
+                    <div class="cake-product-info">
+                        <span class="cake-type">Birthday Cakes</span>
+                        <h3>Vanilla Birthday Cake</h3>
+                        <p>Soft vanilla sponge with smooth, creamy frosting.</p>
+                        <div class="cake-product-bottom"><strong>Rs. 1,800</strong></div>
+                        <div class="btn-row"><a class="mini-btn" href="product-details.html?id=1">View
+                                Details</a><button class="order-cake-btn" type="button" data-add="1">Add to
+                                Cart</button></div>
+                    </div>
+                </article>
+                <article class="cake-product" data-product-id="2" data-cat="chocolate" data-price="2200"
+                    data-name="chocolate fudge cake"
+                    data-search="chocolate fudge cake chocolate cakes rich chocolate sponge layered with chocolate fudge.">
+                    <a class="cake-product-image" href="product-details.html?id=2"
+                        aria-label="View Chocolate Fudge Cake"><img
+                            src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=700&q=80"
+                            alt="Chocolate Fudge Cake" loading="lazy"></a>
+                    <div class="cake-product-info">
+                        <span class="cake-type">Chocolate Cakes</span>
+                        <h3>Chocolate Fudge Cake</h3>
+                        <p>Rich chocolate sponge layered with chocolate fudge.</p>
+                        <div class="cake-product-bottom"><strong>Rs. 2,200</strong></div>
+                        <div class="btn-row"><a class="mini-btn" href="product-details.html?id=2">View
+                                Details</a><button class="order-cake-btn" type="button" data-add="2">Add to
+                                Cart</button></div>
+                    </div>
+                </article>
+                <article class="cake-product" data-product-id="15" data-cat="croissant" data-price="220"
+                    data-name="butter croissant"
+                    data-search="butter croissant croissants flaky, buttery and crispy croissant.">
+                    <a class="cake-product-image" href="product-details.html?id=15"
+                        aria-label="View Butter Croissant"><span class="cake-tag">Popular</span><img
+                            src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=700&q=80"
+                            alt="Butter Croissant" loading="lazy"></a>
+                    <div class="cake-product-info">
+                        <span class="cake-type">Croissants</span>
+                        <h3>Butter Croissant</h3>
+                        <p>Flaky, buttery and crispy croissant.</p>
+                        <div class="cake-product-bottom"><strong>Rs. 220</strong></div>
+                        <div class="btn-row"><a class="mini-btn" href="product-details.html?id=15">View
+                                Details</a><button class="order-cake-btn" type="button" data-add="15">Add to
+                                Cart</button></div>
+                    </div>
+                </article>
+                <article class="cake-product" data-product-id="18" data-cat="cookie" data-price="350"
+                    data-name="chocolate chip cookies"
+                    data-search="chocolate chip cookies cookies crunchy cookies loaded with chocolate chips.">
+                    <a class="cake-product-image" href="product-details.html?id=18"
+                        aria-label="View Chocolate Chip Cookies"><img
+                            src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=700&q=80"
+                            alt="Chocolate Chip Cookies" loading="lazy"></a>
+                    <div class="cake-product-info">
+                        <span class="cake-type">Cookies</span>
+                        <h3>Chocolate Chip Cookies</h3>
+                        <p>Crunchy cookies loaded with chocolate chips.</p>
+                        <div class="cake-product-bottom"><strong>Rs. 350</strong></div>
+                        <div class="btn-row"><a class="mini-btn" href="product-details.html?id=18">View
+                                Details</a><button class="order-cake-btn" type="button" data-add="18">Add to
+                                Cart</button></div>
+                    </div>
+                </article>
+            </div>
+            <p class="center"><a class="btn" href="products.html">Explore Products</a></p>
+        </section>
+        <section class="wrap">
+            <div class="heading"><span class="label">POPULAR COLLECTIONS</span>
+                <h2>Cakes For Every Occasion</h2>
+            </div>
+            <div class="collection-grid"><a class="collection" href="cakes.html?cat=birthday"><img
+                        src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600&q=80"
+                        alt="Birthday Cakes" loading="lazy"><span>Birthday Cakes</span></a><a class="collection"
+                    href="cakes.html?cat=wedding"><img
+                        src="https://images.unsplash.com/photo-1535254973040-607b474cb50d?w=600&q=80"
+                        alt="Wedding Cakes" loading="lazy"><span>Wedding Cakes</span></a><a class="collection"
+                    href="cakes.html?cat=chocolate"><img
+                        src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=600&q=80"
+                        alt="Chocolate Cakes" loading="lazy"><span>Chocolate Cakes</span></a><a class="collection"
+                    href="cakes.html?cat=custom"><img
+                        src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?w=600&q=80"
+                        alt="Customized Cakes" loading="lazy"><span>Customized Cakes</span></a><a class="collection"
+                    href="cakes.html?cat=anniversary"><img
+                        src="https://images.unsplash.com/photo-1519741497674-611481863552?w=600&q=80"
+                        alt="Anniversary Cakes" loading="lazy"><span>Anniversary Cakes</span></a><a class="collection"
+                    href="cakes.html?cat=cupcake"><img
+                        src="https://images.unsplash.com/photo-1571115177098-24ec42ed204d?w=600&q=80" alt="Cupcakes"
+                        loading="lazy"><span>Cupcakes</span></a></div>
+        </section>
+        <section class="wrap">
+            <div class="heading"><span class="label">MADE WITH LOVE</span>
+                <h2>Our Specialties</h2>
+            </div>
+            <div class="grid4"><a class="info-card" href="cakes.html"><img
+                        src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600&q=80" alt="Cakes"
+                        loading="lazy">
+                    <h3>Cakes</h3>
+                    <p>Make every celebration sweeter.</p>
+                </a><a class="info-card" href="bakery-items.html?cat=donut"><img
+                        src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=600&q=80" alt="Donuts"
+                        loading="lazy">
+                    <h3>Donuts</h3>
+                    <p>Sweet happiness in every bite.</p>
+                </a><a class="info-card" href="bakery-items.html?cat=cookie"><img
+                        src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=600&q=80" alt="Cookies"
+                        loading="lazy">
+                    <h3>Cookies</h3>
+                    <p>A perfect treat for every moment.</p>
+                </a><a class="info-card" href="bakery-items.html?cat=bread"><img
+                        src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=600&q=80" alt="Breads"
+                        loading="lazy">
+                    <h3>Breads</h3>
+                    <p>Freshness to complete your day.</p>
+                </a></div>
+        </section>
+        <section class="wrap">
+            <div class="heading"><span class="label">THE BAKERS BITES DIFFERENCE</span>
+                <h2>Why Choose Us</h2>
+            </div>
+            <div class="grid4 why">
+                <div>
+                    <h3>Freshly Baked</h3>
+                    <p>Baked every morning, never reheated.</p>
+                </div>
+                <div>
+                    <h3>Quality Ingredients</h3>
+                    <p>Real butter, real chocolate, careful sourcing.</p>
+                </div>
+                <div>
+                    <h3>Creative Designs</h3>
+                    <p>Cakes finished by hand for your occasion.</p>
+                </div>
+                <div>
+                    <h3>Easy Ordering</h3>
+                    <p>Add to cart and confirm on WhatsApp.</p>
+                </div>
+            </div>
+        </section>
+        <section class="wrap">
+            <div class="heading"><span class="label">KIND WORDS</span>
+                <h2>What Our Customers Say</h2>
+                <p>Sample reviews: replace them with real ones.</p>
+            </div>
+            <div class="grid3">
+                <blockquote class="quote">
+                    <p>“The birthday cake was beautiful and tasted even better. Everyone asked where it was from.”</p>
+                    <footer>Ayesha K.</footer>
+                </blockquote>
+                <blockquote class="quote">
+                    <p>“Fresh croissants every morning. Ordering through WhatsApp was quick and easy.”</p>
+                    <footer>Hamza R.</footer>
+                </blockquote>
+                <blockquote class="quote">
+                    <p>“Our custom wedding cake looked exactly like we imagined. Thank you, Bakers Bites!”</p>
+                    <footer>Sana M.</footer>
+                </blockquote>
+            </div>
+        </section>
+        <section class="offer-section">
+            <h2>Special Offer Coming Soon!</h2>
+            <p>Get ready for amazing discounts at Bakers Bites!</p>
+            <div class="countdown" id="countdown">
+                <div class="time-box">
+                    <h1 id="hours">00</h1><span>Hours</span>
+                </div>
+                <div class="time-box">
+                    <h1 id="minutes">00</h1><span>Minutes</span>
+                </div>
+                <div class="time-box">
+                    <h1 id="seconds">00</h1><span>Seconds</span>
+                </div>
+            </div>
+            <div id="offer-message" class="offer-message">
+                <h2>OFFER STARTED!</h2>
+                <h3>Get 30% OFF on All Bakery Items!</h3>
+                <p>Hurry up! Grab your favourite treats now!</p>
+            </div>
+        </section>
+        <section class="wrap">
+            <div class="heading"><span class="label">FOLLOW US</span>
+                <h2>From Our Kitchen</h2>
+            </div>
+            <div class="gallery"><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=500&q=80"
+                    alt="Vanilla Birthday Cake" loading="lazy"><img
+                    src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=500&q=80" alt="Butter Croissant"
+                    loading="lazy"><img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=500&q=80"
+                    alt="Chocolate Donut" loading="lazy"><img
+                    src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=500&q=80"
+                    alt="Chocolate Chip Cookies" loading="lazy"><img
+                    src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?w=500&q=80"
+                    alt="Custom Designer Cake" loading="lazy"><img
+                    src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=500&q=80" alt="Fudgy Brownies"
+                    loading="lazy"></div>
+        </section>
+        <section class="newsletter">
+            <h2>Join Our Sweet Newsletter</h2>
+            <p>New flavours and offers, straight to your inbox.</p>
+            <form id="newsForm" novalidate><input id="newsEmail" type="email" placeholder="Your email address"
+                    aria-label="Email address"><button class="btn" type="submit">Subscribe</button></form>
+            <p class="note" id="newsNote"></p>
+        </section>
+    </main>
+
+<!-- Location Popup -->
+<div id="locationPopup" class="location-popup">
+    <div class="location-box">
+
+        <div class="location-icon">📍</div>
+
+        <h2>Select Your Location</h2>
+
+        <p>
+            Welcome to Bakers Bites! 
+            Please select your delivery location
+            to find bakery services near you.
+        </p>
+
+        <button id="currentLocationBtn">
+            📍 Use My Current Location
+        </button>
+
+        <div class="location-divider">OR</div>
+
+        <input
+            type="text"
+            id="manualLocation"
+            placeholder="Enter your area or address"
+        >
+
+        <button id="manualLocationBtn">
+            Confirm Location
+        </button>
+
+        <p id="locationMessage"></p>
+
+    </div>
+</div>
+
+    <footer class="site-footer">
+        <div class="footer-grid">
+            <div>
+                <h3>Bakers Bites</h3>
+                <p>Freshly baked happiness in every bite.</p>
+            </div>
+            <div>
+                <h4>Explore</h4><a href="index.html">Home</a><a href="about.html">About Us</a><a
+                    href="cakes.html">Cakes</a><a href="bakery-items.html">Bakery Items</a><a href="products.html">Our
+                    Products</a><a href="contact.html">Contact Us</a><a href="cart.html">Cart</a>
+            </div>
+            <div>
+                <h4>Visit Us</h4>
+                <p>Shop No. 12, Block 7, Main Rashid Minhas Road, Gulshan-e-Iqbal, Karachi, Sindh, Pakistan.</p>
+                <p>Every day, 9:00 AM to 10:00 PM</p>
+                <p>+92 334 7069540</p>
+                <p>hello@bakersbites.com</p>
+            </div>
+            <div>
+                <h4>Follow</h4><a href="#">Instagram</a><a href="#">Facebook</a><a href="#">TikTok</a>
+            </div>
+        </div>
+        <p class="copy">© 2026 Bakers Bites | All Rights Reserved</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
